@@ -1,0 +1,8 @@
+*.class
+.vscode/
+.idea/
+*.jar
+*.war
+*.ear
+bin/
+out/
